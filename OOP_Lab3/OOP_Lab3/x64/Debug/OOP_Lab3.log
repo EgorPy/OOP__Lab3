@@ -1,0 +1,7 @@
+﻿  source.cpp
+C:\Users\8251571\source\repos\OOP_Lab3\OOP_Lab3\source.cpp(511,21): warning C4101: year: неиспользованная локальная переменная
+C:\Users\8251571\source\repos\OOP_Lab3\OOP_Lab3\source.cpp(511,14): warning C4101: month: неиспользованная локальная переменная
+C:\Users\8251571\source\repos\OOP_Lab3\OOP_Lab3\source.cpp(511,9): warning C4101: day: неиспользованная локальная переменная
+C:\Users\8251571\source\repos\OOP_Lab3\OOP_Lab3\source.cpp(510,17): warning C4101: payment: неиспользованная локальная переменная
+C:\Users\8251571\source\repos\OOP_Lab3\OOP_Lab3\source.cpp(510,12): warning C4101: raw: неиспользованная локальная переменная
+  OOP_Lab3.vcxproj -> C:\Users\8251571\source\repos\OOP_Lab3\x64\Debug\OOP_Lab3.exe
